@@ -17,3 +17,5 @@ Picks dark store locations in Bangalore to cover the most orders within 2 km.
 ## Limitations
 Simulated orders, straight-line distance, no rent or running costs.
 The chart script uses results recorded from separate optimizer runs.
+
+**Live demo:** https://dark-store-optimizer.streamlit.app/
