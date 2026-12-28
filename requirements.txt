@@ -1,0 +1,7 @@
+folium
+numpy
+pandas
+pulp<4
+matplotlib
+streamlit
+streamlit-folium
